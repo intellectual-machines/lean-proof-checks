@@ -1,0 +1,8 @@
+{
+  "challenge_module": "F084Challenge",
+  "solution_module": "F084.Main",
+  "theorem_names": ["F084.main_theorem"],
+  "definition_names": ["F084.MainTheorem"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}
