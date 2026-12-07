@@ -1,0 +1,8 @@
+{
+  "challenge_module": "InfluenceChallenge",
+  "solution_module": "Influence.Main",
+  "theorem_names": ["Influence.main_theorem"],
+  "definition_names": ["Influence.Cube", "Influence.weight", "Influence.expect", "Influence.val", "Influence.variance", "Influence.influence", "Influence.totalInfluence", "Influence.Edge", "Influence.mapEdge", "Influence.IsProperty", "Influence.MainTheorem"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}

@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Pilot.Main",
+  "theorem_names": ["Pilot.l1_metric_markov_cotype_two"],
+  "definition_names": ["Pilot.L1", "Pilot.HasMetricMarkovCotypeTwo"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": false
+}
