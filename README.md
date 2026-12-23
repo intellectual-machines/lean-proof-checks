@@ -4,6 +4,7 @@ Five theorems from OpenAI's October 2026 release of AI-written mathematics
 (https://github.com/openai/math), proved in Lean 4 with Mathlib, independently of OpenAI.
 At openai/math commit 25d68c07 (19 December 2026) none of these five theorems has a Lean proof there
 (for 084 their library has the dyadic case only; for 095 the non-spectrahedrality result; for 235 an O(n log n) bound).
+
 | Folder | Paper (openai/math family) | Theorem proved | Lines |
 |---|---|---|---|
 | `l1-markov-cotype/` | Metric Markov cotype two of l1 (332) | Theorem 1.2: l1 has metric Markov cotype 2 with constant 12*sqrt(21) | 1,042 |
