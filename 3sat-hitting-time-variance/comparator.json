@@ -1,0 +1,35 @@
+{
+  "challenge_module": "F235Challenge",
+  "solution_module": "F235.Main",
+  "theorem_names": [
+    "F235.main_theorem",
+    "F235.uncapped"
+  ],
+  "definition_names": [
+    "F235.Assignment",
+    "F235.Clause",
+    "F235.clauseFintype",
+    "F235.Satisfies",
+    "F235.PrefixSAT",
+    "F235.T",
+    "F235.mean",
+    "F235.variance",
+    "F235.RandomKSAT.Assignment",
+    "F235.RandomKSAT.Clause",
+    "F235.RandomKSAT.clauseFintype",
+    "F235.RandomKSAT.clauseMeasurableSpace",
+    "F235.RandomKSAT.Satisfies",
+    "F235.RandomKSAT.Stream",
+    "F235.RandomKSAT.clauseLaw",
+    "F235.RandomKSAT.streamLaw",
+    "F235.RandomKSAT.PrefixSAT",
+    "F235.RandomKSAT.firstFailure",
+    "F235.RandomKSAT.H"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}
