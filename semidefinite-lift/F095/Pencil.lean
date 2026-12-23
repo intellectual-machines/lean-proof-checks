@@ -90,7 +90,7 @@ theorem bStack_mul_mul {R : Type u} [CommRing R] (G : Matrix (Fin 3) (Fin 4) R) 
     rw [Finset.sum_comm]
     refine Finset.sum_congr rfl fun j _ => ?_
     refine Finset.sum_congr rfl fun a _ => ?_
-    simp [mul_comm, mul_left_comm]
+    simp [mul_comm, mul_left_comm] <;> ring
   rw [h]
   refine Fin.cases ?_ (fun i => ?_) i
   · refine Fin.cases ?_ (fun k => ?_) k
